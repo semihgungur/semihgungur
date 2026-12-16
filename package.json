@@ -1,0 +1,14 @@
+{
+  "name": "semihgungur-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Generator for the animated SVG cards on github.com/semihgungur",
+  "scripts": {
+    "fetch": "node scripts/fetch-github.mjs",
+    "generate": "node scripts/generate.mjs",
+    "verify": "node scripts/verify.mjs",
+    "build": "node scripts/generate.mjs && node scripts/verify.mjs"
+  },
+  "engines": { "node": ">=18" }
+}
