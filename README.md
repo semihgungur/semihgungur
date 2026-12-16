@@ -24,7 +24,7 @@
 <br>
 <img src="assets/divider.svg" alt="" width="100%">
 <br>
-<img src="assets/activity.svg" alt="GitHub activity: 17 contributions in the last year across 3 public repositories." width="100%">
+<img src="assets/activity.svg" alt="GitHub activity: 4 contributions in the last year across 1 public repositories." width="100%">
 <br>
 <img src="assets/divider.svg" alt="" width="100%">
 <br>
